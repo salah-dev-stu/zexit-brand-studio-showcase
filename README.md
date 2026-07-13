@@ -23,27 +23,54 @@ operation by just talking to it.
 
 ---
 
-## Demo
+## See it in action — a real session
 
-**Voice-driven AI onboarding** — the owner sets up their brand by talking to it (Arabic, RTL):
+I asked the agent (in Arabic) for a short carousel about a trip to Rome. Instead
+of blindly generating, it **has a conversation first** — it suggested landmarks,
+then asked the **marketing goal** (bookings vs. brand awareness) before spending
+anything:
 
-![onboarding](./images/fresh-5-voice-onboarding.png)
+![agent conversation](./images/live-1-agent-reply.png)
 
-**Chat → on-brand content** — one prompt produces coordinated, brand-locked images + Arabic copy:
+Then it **generated a real, on-brand image of the Colosseum with an Arabic
+caption** — with per-image tools (regenerate, edit, use-as-reference, save):
 
-![generation](./images/fresh-1-generated-content.png)
+![live generation](./images/live-3-generated-live.png)
 
-**Autonomous daily campaign** — the workflow that picks a new destination each day and auto-generates + publishes a carousel, 7 stories, and a reel across a 3-hour window:
+## Onboarding — a voice-driven, 16-step brand interview
+
+The owner sets up their brand by talking to it, in Arabic (RTL). Every step is
+the same cinematic orb interface:
+
+![voice onboarding](./images/fresh-5-voice-onboarding.png)
+![audience step](./images/onboard-4-audience.png)
+
+## More features
+
+**Autonomous daily campaign** — a saved workflow that picks a new destination
+each day and auto-generates + publishes a carousel, 7 stories, and a reel across
+a 3-hour window:
 
 ![automation](./images/fresh-6-automated-campaign.png)
+
+**It plans before it generates** — full content plan (10-slide carousel + 7
+stories with transitions + reel) worked out in chat:
+
+![content plan](./images/fresh-9-content-plan.png)
 
 **Character-consistent asset library** — the same person rendered across every scene/format:
 
 ![gallery](./images/fresh-7-gallery-consistency.png)
 
+**Multi-tenant** — one account manages several separate brands, each with its own
+knowledge, assets, and theme:
+
+![multi-tenant](./images/live-5-multitenant-accounts.png)
+
 <details>
 <summary>More screenshots</summary>
 
+![chat to content](./images/fresh-1-generated-content.png)
 ![welcome](./images/fresh-4-welcome-blackhole.png)
 ![brand kit](./images/fresh-2-studio-brandkit.png)
 ![command palette](./images/fresh-8-command-palette.png)
